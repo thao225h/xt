@@ -1,0 +1,24 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site1.master.cs" Inherits="xt.Site1" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+       <link href="css/stylesheet1.css" rel="stylesheet" />
+
+</head>
+<body>
+    <form id="form1" runat="server">
+       <div id="page">
+           <div id="header">header</div>
+           <div id="menu">menu</div>
+           <div id="content">content</div>
+           <div id="footer">footer</div>
+       </div>
+
+    </form>
+</body>
+</html>
